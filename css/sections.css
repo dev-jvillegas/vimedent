@@ -101,6 +101,17 @@ section {
   gap: 1rem;
   align-items: flex-start;
 }
+.doc-point-icon {
+  width: 44px; height: 44px;
+  flex-shrink: 0;
+  background: var(--light);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  color: var(--blue);
+}
 .esp-accent-icon {
   width: 48px; height: 48px;
   flex-shrink: 0;
@@ -109,7 +120,8 @@ section {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.4rem;
+  font-size: 1.2rem;
+  color: var(--blue);
 }
 .esp-accent-card h4 {
   font-size: .92rem;
@@ -151,7 +163,8 @@ section {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.1rem;
+  font-size: 1rem;
+  color: var(--blue);
 }
 .esp-list-text strong {
   display: block;
@@ -205,7 +218,8 @@ section {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.6rem;
+  font-size: 1.4rem;
+  color: var(--blue);
   margin-bottom: 1.2rem;
 }
 .tech-card h3 {
@@ -225,7 +239,7 @@ section {
 
 .serv-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1.2rem;
   margin-top: 3rem;
 }
@@ -248,7 +262,8 @@ section {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.6rem;
+  font-size: 1.4rem;
+  color: white;
   margin: 0 auto 1rem;
 }
 .serv-card h3 {
@@ -615,23 +630,18 @@ footer {
   letter-spacing: .1em;
   text-transform: uppercase;
 }
-.footer-credit {
-  font-size: 0.72rem;
-  color: #2f8f8b;
-  margin-top: 1rem;
-  letter-spacing: 0.05em;
+.footer-links {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
 }
-
-.footer-credit a {
-  color: #2f8f8b;
+.footer-links a {
+  font-size: .82rem;
+  color: rgba(255,255,255,.5);
   text-decoration: none;
-  transition: color var(--transition);
+  transition: color .2s;
 }
-
-.footer-credit a:hover {
-  color: #ffffff;
-}
-
+.footer-links a:hover { color: var(--aqua); }
 .footer-copy {
   font-size: .75rem;
   color: rgba(255,255,255,.3);
@@ -671,4 +681,21 @@ footer {
 }
 @media (max-width: 480px) {
   .stats-bar { grid-template-columns: repeat(2,1fr); padding: 2rem 6vw; }
+}
+
+.footer-credit {
+  font-size: 0.72rem;
+  color: #2f8f8b;
+  margin-top: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.footer-credit a {
+  color: #2f8f8b;
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+.footer-credit a:hover {
+  color: #ffffff;
 }
